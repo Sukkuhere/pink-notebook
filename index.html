@@ -9,8 +9,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#7a2e4d; --soft:#b5688a; --accent:#ff6f9f; --accent-d:#e3578a; --line:#f6c1d5; --margin:rgba(255,120,165,.45);
-  --paper:rgba(255,251,253,.94); --blush:#fff0f6; --ln:36px;
+  --ink:#7a2e4d; --soft:#b5688a; --accent:#ff6f9f; --accent-d:#e3578a; --line:#d9ccf2; --margin:rgba(160,130,225,.45);
+  --paper:rgba(250,247,255,.94); --blush:#fff0f6; --ln:36px;
 }
 *{box-sizing:border-box}
 html,body{margin:0; min-height:100%}
@@ -38,7 +38,7 @@ body::before{content:""; position:fixed; top:0; left:0; right:0; bottom:0; z-ind
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .3 0 0 0 0 .4 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
   background-size:100% 100%,100% var(--ln),160px 160px;
   border-radius:6px 16px 16px 6px;
-  box-shadow:2px 2px 0 #fcecf2,4px 4px 0 #f8dbe7,6px 6px 0 #f3cadc,8px 9px 0 #eebbd1,0 26px 46px rgba(190,70,120,.32);
+  box-shadow:2px 2px 0 #f3eefc,4px 4px 0 #f8dbe7,6px 6px 0 #f3cadc,8px 9px 0 #eebbd1,0 26px 46px rgba(190,70,120,.32);
   padding:var(--ln) 22px var(--ln) 78px; min-width:0}
 .nb::before{content:""; position:absolute; top:0; bottom:0; left:62px; width:2px; background:var(--margin); box-shadow:5px 0 0 rgba(255,120,165,.22)}
 .spiral{position:absolute; left:-16px; top:4px; bottom:4px; width:44px;
@@ -135,11 +135,11 @@ button{-webkit-appearance:none; appearance:none; touch-action:manipulation; font
 <script>
 /* ============ EDIT THIS PART ============ */
 const CONFIG = {
-  name: "Kajal",          // her name or nickname
+  name: "Payal",          // her name or nickname
   from: "Me",              // who the letter is from
 
-  gateTitle: "Happppyy birthdayyy Kajal!",
-  gateText:  "I made you a tiny notebook. There's a quiz, one important question and a letter. Be nice to it.",
+  gateTitle: "Hey! Are you Payal?",
+  gateText:  "Samay needs your ID verification. You'll have to answer a few questions!",
   openBtn:   "open the notebook",
 
   quizTitle: "pop quiz ({n} of {total})",
